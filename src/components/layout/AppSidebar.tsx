@@ -7,7 +7,8 @@ import {
   Beaker, 
   Compass, 
   Droplets,
-  BarChart3
+  BarChart3,
+  BookOpen
 } from "lucide-react";
 import { NavLink } from "@/components/NavLink";
 import {
@@ -31,6 +32,7 @@ const navItems = [
   { title: "Soil Analysis", url: "/soil-analysis", icon: Compass },
   { title: "Irrigation Planner", url: "/irrigation-planner", icon: Droplets },
   { title: "Rainfall Forecast", url: "/rainfall-forecast", icon: BarChart3 },
+  { title: "Crops Encyclopedia", url: "/crops-encyclopedia", icon: BookOpen },
 ];
 
 export function AppSidebar() {
