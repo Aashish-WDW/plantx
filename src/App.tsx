@@ -13,6 +13,7 @@ import FertilizerGuide from "./pages/FertilizerGuide";
 import SoilAnalysis from "./pages/SoilAnalysis";
 import IrrigationPlanner from "./pages/IrrigationPlanner";
 import RainfallForecast from "./pages/RainfallForecast";
+import CropsEncyclopedia from "./pages/CropsEncyclopedia";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -34,6 +35,7 @@ const App = () => (
             <Route path="/soil-analysis" element={<SoilAnalysis />} />
             <Route path="/irrigation-planner" element={<IrrigationPlanner />} />
             <Route path="/rainfall-forecast" element={<RainfallForecast />} />
+            <Route path="/crops-encyclopedia" element={<CropsEncyclopedia />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </AppLayout>
